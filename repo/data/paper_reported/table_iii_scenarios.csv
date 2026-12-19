@@ -1,0 +1,7 @@
+scenario,touch_mu,touch_sd,strength_mu,strength_sd,motion_mu,motion_sd,label,n
+ordinary_motion,0.18,0.12,0.08,0.07,0.95,0.22,0,729
+brief_contact,0.70,0.35,0.65,0.20,1.05,0.32,0,484
+prolonged_contact,3.70,1.10,0.75,0.15,1.05,0.32,0,353
+abrupt_motion,0.30,0.22,0.18,0.15,2.65,0.62,0,340
+combined_event,3.80,1.10,0.78,0.16,2.75,0.60,1,290
+noisy_combined,2.90,1.50,0.60,0.25,2.20,0.85,1,204
